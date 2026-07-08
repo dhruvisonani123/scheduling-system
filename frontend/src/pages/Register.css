@@ -1,0 +1,21 @@
+body{
+    background:#f5f7fb;
+}
+
+.register-container{
+    min-height:100vh;
+}
+
+.register-card{
+    border:none;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.register-title{
+    font-weight:bold;
+}
+
+.btn-register{
+    width:100%;
+}
